@@ -16,6 +16,21 @@ Converting casual riders into annual subscribers is a key growth driver for bike
 
 ---
 
+## 🧹 Data Cleaning
+
+Cleaning is done in `step2_clean_transform.py` with pandas, on the four quarterly files (Q1 to Q4):
+
+1. **Merge quarters:** The Q2 file uses different column names, so its headers are renamed to match Q1 before the four files are combined into one table.
+2. **Remove duplicates:** Rows with a repeated `trip_id` are dropped, keeping the first one.
+3. **Parse dates:** `start_time` and `end_time` are converted to datetime. Values that cannot be parsed become missing.
+4. **Remove invalid trips:** Rows are dropped if the start or end time is missing, or if the calculated duration (`end_time` minus `start_time`) is zero or negative.
+5. **Clean text fields:** Leading and trailing spaces are stripped from `usertype`. The `tripduration` column is also converted to a number (commas removed).
+6. **Add features:** `ride_length_sec`, `ride_length_min`, `day_of_week` (1 = Monday to 7 = Sunday), `day_name`, `month`, `month_name` and `start_hour`.
+
+The cleaned file is saved as `cyclistic_2019_cleaned.csv` and used for all later analysis steps.
+
+---
+
 ## 📊 Key Insights & Visualizations
 
 ### 1. Rider Volume & Weekly Usage Patterns
