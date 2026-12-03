@@ -8,7 +8,7 @@ An end-to-end data analytics and visualization project analyzing over **3.81 mil
 **Author:** Mohamed Moussa  
 **Date:** November 2026
 
-![Cyclistic dashboard: rides by day of week, top start stations, ride duration share, monthly trend](dashboard.png.jpeg)
+![Cyclistic dashboard: rides by day of week, top start stations, ride duration share, monthly trend](images/dashboard.png.jpeg)
 
 ---
 
@@ -63,9 +63,10 @@ The cleaned file is saved as `cyclistic_2019_cleaned.csv` and used for all later
 
 ## 📁 Repository Structure
 
-* `step1_inspect_merge.py` — Inspects quarterly schemas, aligns `Q2` headers, and merges `Q1`–`Q4` raw CSV files.
-* `step2_clean_transform.py` — Removes invalid durations, validates `3,817,991` trips, and engineers time/date features.
-* `step3_analyze.py` — Generates aggregated summaries by user type, day of week, month, and hour.
-* `step4_extra_summaries.py` — Extracts top 10 starting stations per user type and trip duration buckets.
-* `summary_*.csv` — Aggregated summary datasets powering the Tableau Public dashboard.
+* `src/step1_inspect_merge.py` — Inspects quarterly schemas, aligns `Q2` headers, and merges `Q1`–`Q4` raw CSV files.
+* `src/step2_clean_transform.py` — Removes invalid durations, validates `3,817,991` trips, and engineers time/date features.
+* `src/step3_analyze.py` — Generates aggregated summaries by user type, day of week, month, and hour.
+* `src/step4_extra_summaries.py` — Extracts top 10 starting stations per user type and trip duration buckets.
+* `outputs/summary_*.csv` — Aggregated summary datasets powering the Tableau Public dashboard.
+* `images/dashboard.png.jpeg` — Screenshot of the Tableau dashboard shown at the top of this README.
 * `README.md` — Full project documentation and key findings.
