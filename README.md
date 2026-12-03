@@ -8,6 +8,8 @@ An end-to-end data analytics and visualization project analyzing over **3.81 mil
 **Author:** Mohamed Moussa  
 **Date:** November 2026
 
+![Cyclistic dashboard: rides by day of week, top start stations, ride duration share, monthly trend](dashboard.png.jpeg)
+
 ---
 
 ## 📌 Project Overview
